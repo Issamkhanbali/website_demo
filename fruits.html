@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vilmorin-Mikado Style Website</title>
+  <link rel="stylesheet" href="test.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+.veggie-section {
+  background-color: #f5f5eb;
+  padding: 50px 20px;
+}
+
+.veggie-grid {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 25px;
+}
+
+.veggie-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+  text-align: center;
+}
+
+.veggie-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: contain;
+  padding: 10px;
+  background-color: #fff;
+}
+
+.veggie-label {
+  padding: 12px;
+  font-weight: bold;
+  font-size: 1.1em;
+  background: #274a40;
+  color: white;
+}
+
+.veggie-card:hover {
+  transform: scale(1.05);
+}
+
+.fruits_title {
+  background-color: #274a40;
+  padding: 2%;
+  color: white;
+  border-radius: 10px;
+  text-align: center;
+  font-size: 1.3em;
+}
+
+/* 📱 Mobile version */
+@media (max-width: 600px) {
+  .veggie-section {
+    padding: 25px 10px;
+  }
+
+  .veggie-grid {
+    grid-template-columns: 1fr; /* single column */
+    gap: 15px;
+  }
+
+  .veggie-card {
+    border-radius: 8px;
+  }
+
+  .veggie-card img {
+    height: 150px; /* smaller images for phones */
+    padding: 5px;
+  }
+
+  .veggie-label {
+    font-size: 1em;
+    padding: 10px;
+  }
+
+  .fruits_title {
+    font-size: 1.1em;
+    padding: 10px;
+  }
+}
+</style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="logo">
+        <img id="id_logo_img" src="images/logo.jpeg" alt="Vilmorin-Mikado Logo" 
+        onclick="location.href='index.html'" 
+        style="cursor: pointer;" />
+    </div>
+    <nav class="main-nav">
+      <ul>
+        <li>
+          <a href="index.html" data-section="how-we-are">Who We Are</a>
+        </li>
+        
+        <li>
+          <a href="#" data-section="our-range">Our Range</a>
+          <div class="submenu" id="our-range-submenu">
+            <div>
+              <a href="fruits.html"><p>vegetables</p></a>
+          <a href="fruits.html" class="active"><p>fruits</p></a>
+            </div>
+          </div>
+        </li>
+        <li><a href="find_us.html"  data-section="find-us">Find Us</a></li>
+        <!-- <li><a href="news.html" data-section="news">News</a></li> -->
+        <li><a href="contact_us.html"  data-section="contact-us">Contact Us</a></li>
+        <!-- <li>
+          <a href="join_us.html" data-section="join-us">Join Us</a> -->
+          <!-- <div class="submenu" id="join-us-submenu">
+            <div>
+              <h4>JOIN US</h4>
+              <a href="#"><p>Our current vacancies</p></a>
+            </div>
+          </div> -->
+        <!-- </li> -->
+        <!-- <li><a href="newsroom.html"  data-section="newsroom">Newsroom</a></li> -->
+      </ul>
+    </nav>
+    <div class="actions">
+     <select id="langSelector">
+  <option value="EN">EN</option>
+  <!-- <option value="FR">FR</option> -->
+</select>
+      <!-- <button class="site-btn">Our Sites</button> -->
+    </div>
+  </header>
+ <section class="hero">
+    <img style="background-size: cover;" src="https://s.yimg.com/ny/api/res/1.2/4Xp29mRQWl_LBpTjy7mxsg--/YXBwaWQ9aGlnaGxhbmRlcjt3PTEyNDI7aD02OTc7Y2Y9d2VicA--/https://media.zenfs.com/en/chowhound_739/352bc0178924d4a733653892ef6ad50f" alt="Field" class="hero-bg" />
+  </section>
+
+  <section class="about-section">
+    <div class="about-container">
+        <h1 class="fruits_title" id="system-breadcrumb" class="visually-hidden">Fruits</h1>
+    </div>
+  </section>
+
+<section class="veggie-section" >
+  <div class="veggie-grid">
+
+    <div class="veggie-card" data-key="Mango">
+      <img src="https://m.media-amazon.com/images/I/8111GVVXLwL._SL1500_.jpg" alt="Mango">
+      <div class="veggie-label">Mango</div>
+    </div>
+
+    <div class="veggie-card" data-key="watermelon">
+      <img src="https://weresmartworld.com/sites/default/files/styles/full_screen/public/2021-04/watermeloen_2.jpg?itok=CCYHLr5M" alt="Watermelon">
+      <div class="veggie-label">Watermelon</div>
+    </div>
+
+    <div class="veggie-card" data-key="Strawberry">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYhH7x0b_4GdHC4IhChB6EeC4KJLXcUkQCNA&s" alt="Strawberry">
+      <div class="veggie-label">Strawberry</div>
+    </div>
+
+    <div class="veggie-card" data-key="Orange">
+      <img src="https://www.quanta.org/orange/orange.jpg" alt="Orange">
+      <div class="veggie-label">Orange</div>
+    </div>
+
+    <div class="veggie-card" data-key="Apple">
+      <img src="https://cdn.mafrservices.com/sys-master-root/h59/hc5/35139577085982/369185_main.jpg" alt="Apple">
+      <div class="veggie-label">Apple</div>
+    </div>
+
+    <div class="veggie-card" data-key="Grapes">
+      <img src="https://extension.psu.edu/media/catalog/product/i/m/image_3777_1_2_1_262_1_23_1_28_2_11_2_2_2_38_1_94_7_2_24_46_6_414_49_21_45_2_25_15_1_9_1_18_9_6_5_1_21_3_29_8_2_1_13_5_1_2232.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=336&width=504&canvas=504:336" alt="Grapes">
+      <div class="veggie-label">Grapes</div>
+    </div>
+
+    <div class="veggie-card" data-key="Banana">
+      <img src="https://www.bobtailfruit.co.uk/media/mageplaza/blog/post/4/2/42e9as7nataai4a6jcufwg.jpeg" alt="Banana">
+      <div class="veggie-label">Banana</div>
+    </div>
+
+  </div>
+</section>
+  <section class="about-section" >
+    <div class="about-container">
+        <h1 class="fruits_title" id="system-breadcrumb" class="visually-hidden">vegetables</h1>
+    </div>
+  </section>
+  
+
+
+  <section class="veggie-section">
+  <div class="veggie-grid">
+
+    <div class="veggie-card" data-key="Pepper">
+      <img src="https://png.pngtree.com/png-clipart/20250107/original/pngtree-bell-peper-isolated-vegetables-for-food-transparent-background-png-image_19050687.png" alt="Pepper">
+      <div class="veggie-label">Pepper</div>
+    </div>
+
+    <div class="veggie-card" data-key="tomato">
+      <img src="images/tom-removebg-preview.png" alt="Tomato">
+      <div class="veggie-label">Tomato</div>
+    </div>
+
+    <div class="veggie-card" data-key="eggplant">
+      <img src="images/pp.png" alt="Eggplant">
+      <div class="veggie-label">Eggplant</div>
+    </div>
+
+    <div class="veggie-card" data-key="Onion">
+      <img src="https://www.pngplay.com/wp-content/uploads/2/Onion-Background-PNG.png" alt="Onion">
+      <div class="veggie-label">Onion</div>
+    </div>
+
+    <div class="veggie-card" data-key="Basil">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQt2yHeS_dHPKTpUbJjnHLIBdQWWpgpQiAtY7iH4OnODT-pKLFsaiuk7Sr07nn4Ev9Wqlw&usqp=CAU" alt="Basil">
+      <div class="veggie-label">Basil</div>
+    </div>
+
+    <div class="veggie-card" data-key="cucumber">
+      <img src="images/cuc.png" alt="Cucumber">
+      <div class="veggie-label">Cucumber</div>
+    </div>
+
+    <div class="veggie-card" data-key="Cabbage">
+      <img src="https://www.transparentpng.com/download/vegetable/fZslFj-vegetable-cabbage-transparent.png" alt="Cabbage">
+      <div class="veggie-label">Cabbage</div>
+    </div>
+
+    <div class="veggie-card" data-key="carrot">
+      <img src="images/carr (1) (1).png" alt="Carrot">
+      <div class="veggie-label">Carrot</div>
+    </div>
+
+  </div>
+</section>
+<div id="popup" style="display:none; position:fixed; top:10%; left:50%; transform: translateX(-50%); background:#fff; border:1px solid #ccc; padding:20px; z-index:1000; max-width: 400px;">
+  <button class="close" style="float:right; cursor:pointer;">&times;</button>
+  <h2 id="popup-title"></h2>
+  <p id="popup-description"></p>
+  <div id="popup-types" style="display:flex; gap:10px; flex-wrap:wrap;"></div>
+</div>
+  <section class="footer-top">
+    <div class="footer-sites">
+      <div>
+        <strong>Netherlands:</strong> Holland
+      </div>
+    </div>
+  </section>
+
+<!-- Footer Bottom -->
+<footer class="footer-bottom">
+  <div class="footer-columns">
+    <!-- Left logo -->
+    <div class="footer-logo">
+      <img src="images/logo.jpeg" alt="Vilmorin Logo" />
+      
+    </div>
+
+    <!-- Links -->
+    <div class="footer-links">
+      <h4>OUR RANGE</h4>
+      <p>LEAFY</p>
+      <p>SOLANACEAE</p>
+      <p>ROOTS AND BULBS</p>
+      <p>GOURDS AND BRASSICAS</p>
+      <p>INDUSTRY RANGE</p>
+    </div>
+    <div class="footer-links">
+      <h4>INFO</h4>
+      <p>JOIN US</p>
+      <p>CONTACT US</p>
+      <p>FIND US</p>
+    </div>
+    <div class="footer-links">
+      <h4>LEGAL</h4>
+      <p>GENERAL TERMS AND CONDITIONS OF USE</p>
+      <p>PERSONAL DATA</p>
+      <p>DOCUMENTS LÉGAUX</p>
+    </div>
+
+    <!-- Social -->
+    <div class="footer-social">
+      <h4>FOLLOW US</h4>
+      <a href="https://www.linkedin.com" target="_blank">
+        <i class="fab fa-linkedin fa-2x" style="color: #0077b5;"></i>
+      </a>
+      <img src="images/logo.jpeg" alt="Vilmorin Sub Logo" />
+    </div>
+  </div>
+</footer>
+<script src="test.js"></script>
+
+</body>
+</html>
